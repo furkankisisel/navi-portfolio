@@ -233,18 +233,19 @@ if (skillOrbit && skillChips.length) {
 
   skillOrbit.addEventListener('click', (event) => {
     if (event.target.closest('a, button, input, label, select, textarea')) return;
-    const bounds = skillOrbit.getBoundingClientRect();
-    const mobile = window.innerWidth <= 760;
-    const edge = mobile ? 12 : 8;
+    // Shuffle the icons between the designed slots so they never cover the message or each other.
+    const slots = skillChips.map((chip) => [chip.style.getPropertyValue('--const-x'), chip.style.getPropertyValue('--const-y')]);
+    for (let i = slots.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [slots[i], slots[j]] = [slots[j], slots[i]];
+    }
     skillOrbit.classList.remove('is-reflowing');
     skillChips.forEach((chip, index) => {
-      const x = edge + Math.random() * (100 - edge * 2);
-      const y = edge + Math.random() * (100 - edge * 2);
-      chip.style.setProperty('--const-x', `${x}%`);
-      chip.style.setProperty('--const-y', `${y}%`);
+      chip.style.setProperty('--const-x', slots[index][0]);
+      chip.style.setProperty('--const-y', slots[index][1]);
       chip.style.setProperty('--reflow-delay', `${index * 22}ms`);
     });
-    void bounds.width;
+    void skillOrbit.offsetWidth;
     skillOrbit.classList.add('is-reflowing');
     window.setTimeout(() => skillOrbit.classList.remove('is-reflowing'), 780);
     scheduleNetwork();
