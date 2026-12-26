@@ -5,9 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Furkan Çalık — Bilgisayar Mühendisi portföyü" />
     <title>Furkan Çalık — Bilgisayar Mühendisi</title>
+    <script>document.documentElement.classList.add('js')</script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="firefly.css" />
     <link rel="stylesheet" href="scene.css" />
@@ -47,14 +49,13 @@
           <div class="orbit orbit-two"></div>
           <div class="navi-note"><span class="pulse"></span> Navi çevrimiçi</div>
           <div class="webgl-canvas" aria-hidden="true"></div>
-          <img class="navi" src="navi.png" alt="Navi isimli lacivert ve turkuaz gecko maskot" />
+          <img class="navi" src="navi.webp" alt="Navi isimli lacivert ve turkuaz gecko maskot" />
           <p class="navi-hint">İmlecini gezdir</p>
         </div>
-        <div class="hero-index">01 / 04</div>
       </section>
 
       <section class="marquee" aria-label="Uzmanlık alanları">
-        <div class="marquee-track"><span>Ürün odaklı mühendislik</span><i>✦</i><span>Yaratıcı teknoloji</span><i>✦</i><span>Akıcı deneyimler</span><i>✦</i><span>Ürün odaklı mühendislik</span><i>✦</i><span>Yaratıcı teknoloji</span><i>✦</i></div>
+        <div class="marquee-track"><div><span>Ürün odaklı mühendislik</span><i>✦</i><span>Yaratıcı teknoloji</span><i>✦</i><span>Akıcı deneyimler</span><i>✦</i><span>Ürün odaklı mühendislik</span><i>✦</i><span>Yaratıcı teknoloji</span><i>✦</i><span>Akıcı deneyimler</span><i>✦</i><span>Ürün odaklı mühendislik</span><i>✦</i><span>Yaratıcı teknoloji</span><i>✦</i><span>Akıcı deneyimler</span><i>✦</i></div><div aria-hidden="true"><span>Ürün odaklı mühendislik</span><i>✦</i><span>Yaratıcı teknoloji</span><i>✦</i><span>Akıcı deneyimler</span><i>✦</i><span>Ürün odaklı mühendislik</span><i>✦</i><span>Yaratıcı teknoloji</span><i>✦</i><span>Akıcı deneyimler</span><i>✦</i><span>Ürün odaklı mühendislik</span><i>✦</i><span>Yaratıcı teknoloji</span><i>✦</i><span>Akıcı deneyimler</span><i>✦</i></div></div>
       </section>
 
       <section class="about section" id="hakkimda">
@@ -77,57 +78,114 @@
         <h2 class="visually-hidden">Beceriler ve kullandığım teknolojiler</h2>
         <div class="skill-orbit" aria-label="Becerilerim: Kotlin, Flutter, Dart, Android Studio, Java, Python, Firebase, Supabase, PostgreSQL, SQLite, Git, Linux, Docker, Gemini, Arduino, Jetpack Compose, C++, GitHub Actions ve Room">
           <p class="skill-message">Farklı araçlar,<br /><strong>tek bir merak.</strong></p>
-          <span class="skill-chip flutter" style="--start-x:8%;--start-y:14%;--mobile-x:7%;--mobile-y:8%" role="img" aria-label="Flutter"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="" /></span>
-          <span class="skill-chip dart" style="--start-x:31%;--start-y:8%;--mobile-x:39%;--mobile-y:4%" role="img" aria-label="Dart"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="" /></span>
-          <span class="skill-chip firebase" style="--start-x:76%;--start-y:15%;--mobile-x:76%;--mobile-y:9%" role="img" aria-label="Firebase"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="" /></span>
-          <span class="skill-chip kotlin" style="--start-x:54%;--start-y:20%;--mobile-x:20%;--mobile-y:20%" role="img" aria-label="Kotlin"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="" /></span>
-          <span class="skill-chip java" style="--start-x:18%;--start-y:39%;--mobile-x:57%;--mobile-y:22%" role="img" aria-label="Java ve JavaFX"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="" /></span>
-          <span class="skill-chip ai" style="--start-x:87%;--start-y:38%;--mobile-x:82%;--mobile-y:32%" role="img" aria-label="Google Gemini"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4c4 15 13 24 28 28-15 4-24 13-28 28C28 45 19 36 4 32 19 28 28 19 32 4Z" fill="currentColor"/><path d="M47 5c1 5 4 8 9 9-5 1-8 4-9 9-1-5-4-8-9-9 5-1 8-4 9-9Z" fill="currentColor" opacity=".5"/></svg></span>
-          <span class="skill-chip hardware" style="--start-x:69%;--start-y:54%;--mobile-x:43%;--mobile-y:40%" role="img" aria-label="Arduino"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="" /></span>
-          <span class="skill-chip compose" style="--start-x:5%;--start-y:69%;--mobile-x:70%;--mobile-y:47%" role="img" aria-label="Jetpack Compose"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" alt="" /></span>
-          <span class="skill-chip cpp" style="--start-x:29%;--start-y:66%;--mobile-x:14%;--mobile-y:53%" role="img" aria-label="C++"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="" /></span>
-          <span class="skill-chip git" style="--start-x:89%;--start-y:72%;--mobile-x:48%;--mobile-y:59%" role="img" aria-label="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="" /></span>
-          <span class="skill-chip actions" style="--start-x:48%;--start-y:76%;--mobile-x:83%;--mobile-y:65%" role="img" aria-label="GitHub Actions"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="" /></span>
-          <span class="skill-chip android" style="--start-x:59%;--start-y:6%;--mobile-x:5%;--mobile-y:73%" role="img" aria-label="Android Studio"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="" /></span>
-          <span class="skill-chip room" style="--start-x:66%;--start-y:34%;--mobile-x:73%;--mobile-y:82%" role="img" aria-label="Room veritabanı"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="14" rx="22" ry="9" fill="currentColor"/><path d="M10 14v35c0 5 10 9 22 9s22-4 22-9V14M10 31c0 5 10 9 22 9s22-4 22-9" fill="none" stroke="currentColor" stroke-width="5"/></svg></span>
-          <span class="skill-chip python" style="--start-x:14%;--start-y:28%;--mobile-x:74%;--mobile-y:17%" role="img" aria-label="Python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" /></span>
-          <span class="skill-chip supabase" style="--start-x:62%;--start-y:12%;--mobile-x:25%;--mobile-y:29%" role="img" aria-label="Supabase"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="" /></span>
-          <span class="skill-chip postgres" style="--start-x:82%;--start-y:28%;--mobile-x:57%;--mobile-y:35%" role="img" aria-label="PostgreSQL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="" /></span>
-          <span class="skill-chip sqlite" style="--start-x:45%;--start-y:47%;--mobile-x:14%;--mobile-y:47%" role="img" aria-label="SQLite"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="" /></span>
-          <span class="skill-chip linux" style="--start-x:12%;--start-y:58%;--mobile-x:86%;--mobile-y:48%" role="img" aria-label="Linux"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="" /></span>
-          <span class="skill-chip docker" style="--start-x:82%;--start-y:56%;--mobile-x:68%;--mobile-y:70%" role="img" aria-label="Docker"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="" /></span>
+          <span class="skill-chip flutter" style="--start-x:9%;--start-y:12%;--mobile-x:20%;--mobile-y:8%" role="img" aria-label="Flutter"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="" /></span>
+          <span class="skill-chip dart" style="--start-x:28%;--start-y:9%;--mobile-x:50%;--mobile-y:8%" role="img" aria-label="Dart"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="" /></span>
+          <span class="skill-chip firebase" style="--start-x:45%;--start-y:15%;--mobile-x:80%;--mobile-y:8%" role="img" aria-label="Firebase"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="" /></span>
+          <span class="skill-chip kotlin" style="--start-x:63%;--start-y:9%;--mobile-x:12%;--mobile-y:22%" role="img" aria-label="Kotlin"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="" /></span>
+          <span class="skill-chip java" style="--start-x:82%;--start-y:13%;--mobile-x:37%;--mobile-y:20%" role="img" aria-label="Java ve JavaFX"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="" /></span>
+          <span class="skill-chip ai" style="--start-x:18%;--start-y:31%;--mobile-x:62%;--mobile-y:22%" role="img" aria-label="Google Gemini"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4c4 15 13 24 28 28-15 4-24 13-28 28C28 45 19 36 4 32 19 28 28 19 32 4Z" fill="currentColor"/><path d="M47 5c1 5 4 8 9 9-5 1-8 4-9 9-1-5-4-8-9-9 5-1 8-4 9-9Z" fill="currentColor" opacity=".5"/></svg></span>
+          <span class="skill-chip hardware" style="--start-x:70%;--start-y:29%;--mobile-x:87%;--mobile-y:20%" role="img" aria-label="Arduino"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="" /></span>
+          <span class="skill-chip compose" style="--start-x:91%;--start-y:33%;--mobile-x:22%;--mobile-y:35%" role="img" aria-label="Jetpack Compose"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" alt="" /></span>
+          <span class="skill-chip cpp" style="--start-x:7%;--start-y:50%;--mobile-x:51%;--mobile-y:34%" role="img" aria-label="C++"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="" /></span>
+          <span class="skill-chip git" style="--start-x:26%;--start-y:51%;--mobile-x:79%;--mobile-y:35%" role="img" aria-label="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="" /></span>
+          <span class="skill-chip actions" style="--start-x:77%;--start-y:49%;--mobile-x:20%;--mobile-y:65%" role="img" aria-label="GitHub Actions"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="" /></span>
+          <span class="skill-chip android" style="--start-x:92%;--start-y:53%;--mobile-x:49%;--mobile-y:66%" role="img" aria-label="Android Studio"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="" /></span>
+          <span class="skill-chip room" style="--start-x:16%;--start-y:70%;--mobile-x:80%;--mobile-y:65%" role="img" aria-label="Room veritabanı"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="14" rx="22" ry="9" fill="currentColor"/><path d="M10 14v35c0 5 10 9 22 9s22-4 22-9V14M10 31c0 5 10 9 22 9s22-4 22-9" fill="none" stroke="currentColor" stroke-width="5"/></svg></span>
+          <span class="skill-chip python" style="--start-x:35%;--start-y:72%;--mobile-x:12%;--mobile-y:79%" role="img" aria-label="Python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" /></span>
+          <span class="skill-chip supabase" style="--start-x:66%;--start-y:70%;--mobile-x:37%;--mobile-y:80%" role="img" aria-label="Supabase"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="" /></span>
+          <span class="skill-chip postgres" style="--start-x:84%;--start-y:71%;--mobile-x:62%;--mobile-y:78%" role="img" aria-label="PostgreSQL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="" /></span>
+          <span class="skill-chip sqlite" style="--start-x:26%;--start-y:90%;--mobile-x:87%;--mobile-y:80%" role="img" aria-label="SQLite"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="" /></span>
+          <span class="skill-chip linux" style="--start-x:50%;--start-y:86%;--mobile-x:30%;--mobile-y:93%" role="img" aria-label="Linux"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="" /></span>
+          <span class="skill-chip docker" style="--start-x:75%;--start-y:90%;--mobile-x:68%;--mobile-y:92%" role="img" aria-label="Docker"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="" /></span>
         </div>
       </section>
 
       <section class="projects section" id="projeler">
-        <div class="section-heading reveal"><div><p class="eyebrow"><span></span> Seçili çalışmalar</p><h2>İnşa ettiklerim.</h2></div><p>Mobil deneyim, yapay zeka, güvenlik ve donanım arasında dolaşan beş ayrıntılı proje.</p></div>
+        <div class="section-heading reveal"><div><p class="eyebrow"><span></span> Seçili çalışmalar</p><h2>İnşa ettiklerim.</h2></div><p>Masaüstünden telefona, oyundan kliniğe: indirip deneyebileceğin ya da kodunu okuyabileceğin işler.</p></div>
         <div class="project-list">
-          <article class="project mira reveal">
-            <div class="project-visual"><span class="visual-label">MIRA</span><div class="mira-panel" aria-hidden="true"><div class="mira-sun"></div><div class="mira-orbit"></div><div class="mira-habit h1"><i></i><span></span></div><div class="mira-habit h2"><i></i><span></span></div><div class="mira-habit h3"><i></i><span></span></div></div><span class="mira-petal petal-one" aria-hidden="true"></span><span class="mira-petal petal-two" aria-hidden="true"></span></div>
-            <div class="project-meta"><p>01 — Yapay zeka destekli wellbeing</p><h3>Mira</h3><p>Sirkadiyen ritme göre alışkanlık önerileri üreten, offline-first çalışan; AI koç, sosyal çevreler ve oyunlaştırma içeren kişisel gelişim ürünü.</p><div class="project-tags"><span>Flutter</span><span>Firebase</span><span>Groq</span></div><a class="project-link" href="https://github.com/furkankisisel/mira" target="_blank" rel="noreferrer">GitHub’da incele <span>↗</span></a></div>
+          <article class="project navi-app reveal">
+            <div class="project-visual"><img src="images/navi-windows.webp" alt="Navi paneli: Claude Code’dan gelen bir izin isteği, oturum geçmişi ve kullanım limiti" width="1400" height="840" loading="lazy" /></div>
+            <div class="project-meta">
+              <p class="project-kind"><span lang="en">Windows</span> uygulaması</p>
+              <h3>Navi</h3>
+              <p>Ekranın üstünde yaşayan bir Dynamic Island. Müziği, sistem durumunu, bildirimleri ve yapay zekâ ajanlarını küçük bir çentikte topluyor; Claude Code’un izin isteklerini pencere değiştirmeden yanıtlıyorsun. Sunucusu ve hesabı yok, her şey bilgisayarında çalışıyor.</p>
+              <div class="project-tags"><span>Windows 10/11</span><span>Rust</span><span>11 dil</span></div>
+              <div class="project-links"><a class="button" href="https://github.com/furkankisisel/navi-releases/releases/latest" target="_blank" rel="noreferrer">Windows için indir <span>↓</span></a><a class="project-link" href="https://github.com/furkankisisel/navi" target="_blank" rel="noreferrer">GitHub’da incele <span>↗</span></a></div>
+            </div>
           </article>
-          <article class="project eloa reveal">
-            <div class="project-visual"><span class="visual-label">ELOA</span><div class="eloa-layer el-back" aria-hidden="true"></div><div class="eloa-layer el-middle" aria-hidden="true"></div><div class="eloa-palm" aria-hidden="true"><svg viewBox="0 0 120 150"><path d="M39 134c-8-11-15-25-23-44-3-8 5-14 11-8l13 17-4-57c-1-9 10-10 12-2l5 39-1-53c0-10 12-10 13 0l1 52 3-48c1-9 12-8 12 1l-2 50 8-34c2-8 13-6 11 3l-9 46c9-13 20-9 13 3l-19 34c-8 15-34 18-44 1Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 108c12-12 27-13 40-3M51 118c9-6 21-6 30 0" fill="none" stroke="currentColor" stroke-width="2" opacity=".6"/></svg></div><span class="eloa-spark spark-one" aria-hidden="true">✦</span><span class="eloa-spark spark-two" aria-hidden="true">✦</span></div>
-            <div class="project-meta"><p>02 — Multimodal yapay zeka</p><h3>Eloa</h3><p>El, yüz ve rüya yorumlarını; kamera akışı, Gemini’nin görsel muhakemesi ve Groq’nun hızlı metin senteziyle tek bir mobil deneyimde buluşturuyor.</p><div class="project-tags"><span>Gemini</span><span>Flutter</span><span>Auth</span></div><a class="project-link" href="https://github.com/furkankisisel/eloa" target="_blank" rel="noreferrer">GitHub’da incele <span>↗</span></a></div>
+          <article class="project catisma reveal">
+            <div class="project-visual"><img src="images/catisma-mac.webp" alt="Çatışma’dan bir maç: mantar platformlarda altı savaşçı" width="1200" height="674" loading="lazy" /></div>
+            <div class="project-meta">
+              <p class="project-kind">Çok oyunculu oyun</p>
+              <h3>Çatışma</h3>
+              <p>Arkadaşlarınla aynı odada, altı kişiye kadar oynanan 2B arena savaşı. Telefon ve bilgisayar aynı maçta buluşuyor: Wi-Fi’dan ya da internet koduyla, bas-konuş sesli sohbetle, 100 haritada.</p>
+              <div class="project-tags"><span>Unity</span><span>Android</span><span>Windows</span></div>
+              <div class="project-links"><a class="project-link" href="https://furkankisisel.github.io/catisma-indir/" target="_blank" rel="noreferrer">Oyunu indir <span>↓</span></a><a class="project-link" href="https://github.com/furkankisisel/catisma-indir" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div>
+            </div>
+          </article>
+          <article class="project mira reveal">
+            <div class="project-visual"><img class="phone p-back" src="images/mira-vizyon.webp" alt="Mira’nın vizyon panosu ekranı" width="520" height="1054" loading="lazy" /><img class="phone p-front" src="images/mira-zaman.webp" alt="Mira’da alışkanlık için zaman dilimi seçimi" width="520" height="1054" loading="lazy" /></div>
+            <div class="project-meta">
+              <p class="project-kind">Yapay zekâ destekli <span lang="en">wellbeing</span></p>
+              <h3>Mira</h3>
+              <p>Alışkanlıkları sirkadiyen ritme göre planlayan, çevrimdışı da çalışan bir uygulama. Yapay zekâ koçu, vizyon panosu ve sosyal çevreler tek yerde.</p>
+              <div class="project-tags"><span>Flutter</span><span>Firebase</span><span>Groq</span></div>
+              <div class="project-links"><a class="project-link" href="https://play.google.com/store/apps/details?id=com.koralabs.mira" target="_blank" rel="noreferrer">Google Play <span>↗</span></a><a class="project-link" href="https://github.com/furkankisisel/mira" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div>
+            </div>
           </article>
           <article class="project prayly reveal">
-            <div class="project-visual"><span class="visual-label">PRAYLY</span><div class="prayly-back" aria-hidden="true"></div><div class="prayly-window" aria-hidden="true"><div class="prayly-moon"></div><svg viewBox="0 0 240 180"><path d="M42 151h156v-15h-19V89h-13v47h-16v-17c0-21-14-36-30-43-16 7-30 22-30 43v17H74V89H61v47H42z" fill="currentColor"/><path d="M111 151v-27a9 9 0 0 1 18 0v27" fill="#17343b"/></svg><span class="prayly-star star-one">✦</span><span class="prayly-star star-two">✦</span></div></div>
-            <div class="project-meta"><p>03 — Offline-first companion</p><h3>Prayly</h3><p>Namaz vakitleri, sensör destekli kıble pusulası, cami günlüğü ve koleksiyon mekaniklerini retro piksel estetiğinde bir araya getiriyor.</p><div class="project-tags"><span>Sensörler</span><span>SQLite</span><span>Flutter</span></div><a class="project-link" href="https://github.com/furkankisisel/prayly" target="_blank" rel="noreferrer">GitHub’da incele <span>↗</span></a></div>
+            <div class="project-visual"><img class="phone p-back" src="images/prayly-kartlar.webp" alt="Prayly’nin kart koleksiyonu ekranı" width="520" height="1054" loading="lazy" /><img class="phone p-front" src="images/prayly-vakitler.webp" alt="Prayly’nin namaz vakitleri ve geri sayım ekranı" width="520" height="1054" loading="lazy" /></div>
+            <div class="project-meta">
+              <p class="project-kind">Çevrimdışı yol arkadaşı</p>
+              <h3>Prayly</h3>
+              <p>Namaz vakitleri, sensör destekli kıble pusulası ve cami günlüğü. Seviyeler ve toplanabilir kartlar, düzenli ibadeti küçük bir koleksiyona dönüştürüyor.</p>
+              <div class="project-tags"><span>Flutter</span><span>SQLite</span><span>Sensörler</span></div>
+              <div class="project-links"><a class="project-link" href="https://github.com/furkankisisel/prayly" target="_blank" rel="noreferrer">GitHub’da incele <span>↗</span></a></div>
+            </div>
           </article>
           <article class="project audiometer reveal">
-            <div class="project-visual"><span class="visual-label">AUDIO</span><div class="audio-panel" aria-hidden="true"><div class="audio-toolbar"><i></i><i></i><i></i><span></span></div><svg class="audio-chart" viewBox="0 0 300 180"><path d="M20 20H280M20 55H280M20 90H280M20 125H280M20 160H280M20 20V160M85 20V160M150 20V160M215 20V160M280 20V160" fill="none" stroke="#8bb8b8" stroke-width="1" opacity=".45"/><polyline points="28,57 82,64 136,96 190,120 244,94 276,89" fill="none" stroke="#ef7c6e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="28,86 82,75 136,88 190,104 244,81 276,72" fill="none" stroke="#4b97bb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><g fill="#f6f9f4" stroke="#ef7c6e" stroke-width="4"><circle cx="28" cy="57" r="6"/><circle cx="82" cy="64" r="6"/><circle cx="136" cy="96" r="6"/><circle cx="190" cy="120" r="6"/><circle cx="244" cy="94" r="6"/><circle cx="276" cy="89" r="6"/></g><g fill="#f6f9f4" stroke="#4b97bb" stroke-width="4"><circle cx="28" cy="86" r="5"/><circle cx="82" cy="75" r="5"/><circle cx="136" cy="88" r="5"/><circle cx="190" cy="104" r="5"/><circle cx="244" cy="81" r="5"/><circle cx="276" cy="72" r="5"/></g></svg></div><div class="audio-pulse" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
-            <div class="project-meta"><p>04 — Klinik sistem &amp; donanım</p><h3>Odyometre</h3><p>ISO 8253-1 standartlarına göre gerçek zamanlı odyogram çizen; JavaFX arayüzünü Arduino tabanlı ses donanımıyla seri haberleşme üzerinden bağlayan disiplinlerarası sistem.</p><div class="project-tags"><span>JavaFX</span><span>Arduino</span><span>Proteus</span></div><a class="project-link" href="https://github.com/furkankisisel/audiometer-clinical-system" target="_blank" rel="noreferrer">GitHub’da incele <span>↗</span></a></div>
+            <div class="project-visual"><img src="images/odyometre.webp" alt="Odyometre yazılımında sağ ve sol kulak için çizilmiş odyogram" width="1200" height="786" loading="lazy" /></div>
+            <div class="project-meta">
+              <p class="project-kind">Klinik sistem &amp; donanım</p>
+              <h3>Odyometre</h3>
+              <p>Gerçek zamanlı odyogram çizen işitme testi sistemi. JavaFX arayüzü, simüle edilmiş Arduino donanımıyla seri haberleşme üzerinden konuşuyor ve işitme eşiğini kendisi buluyor. Ankara Üniversitesi’nde disiplinlerarası bir ekiple geliştirildi.</p>
+              <div class="project-tags"><span>Java 21</span><span>JavaFX</span><span>Arduino</span><span>Proteus</span></div>
+              <div class="project-links"><a class="project-link" href="https://github.com/furkankisisel/audiometer-clinical-system" target="_blank" rel="noreferrer">GitHub’da incele <span>↗</span></a></div>
+            </div>
           </article>
           <article class="project misal reveal">
-            <div class="project-visual"><span class="visual-label">MİSAL</span><div class="message-bubble b1"></div><div class="message-bubble b2"></div><div class="message-bubble b3"></div></div>
-            <div class="project-meta"><p>05 — Güvenli iletişim</p><h3>Misal</h3><p>Android KeyStore ile RSA-OAEP ve AES-GCM kullanan, WebRTC üzerinden sesli/görüntülü görüşmeler yapan; gerçek zamanlı ve uçtan uca şifreli mesajlaşma platformu.</p><div class="project-tags"><span>Kotlin</span><span>WebRTC</span><span>E2EE</span></div><a class="project-link" href="https://github.com/furkankisisel/Misal" target="_blank" rel="noreferrer">GitHub’da incele <span>↗</span></a></div>
+            <div class="project-visual" data-navi-dock><div class="misal-chat" aria-hidden="true"><p class="bubble in">Akşam arayayım mı?</p><p class="bubble cipher">9f2c a81e 04d7 bb63 5e10 c4f8</p><p class="bubble out">Olur, görüntülü konuşalım.</p><p class="misal-key">AES-GCM · RSA-OAEP</p></div></div>
+            <div class="project-meta">
+              <p class="project-kind">Güvenli iletişim</p>
+              <h3>Misal</h3>
+              <p>Uçtan uca şifreli mesajlaşma ve WebRTC ile sesli, görüntülü görüşme. Anahtarlar Android KeyStore’da üretiliyor ve orada kalıyor.</p>
+              <div class="project-tags"><span>Kotlin</span><span>Compose</span><span>WebRTC</span></div>
+              <div class="project-links"><a class="project-link" href="https://github.com/furkankisisel/Misal" target="_blank" rel="noreferrer">GitHub’da incele <span>↗</span></a></div>
+            </div>
           </article>
+          <article class="project eloa reveal">
+            <div class="project-visual" data-navi-dock><div class="eloa-layer el-back" aria-hidden="true"></div><div class="eloa-layer el-middle" aria-hidden="true"></div><div class="eloa-palm" aria-hidden="true"><svg viewBox="0 0 120 150"><path d="M39 134c-8-11-15-25-23-44-3-8 5-14 11-8l13 17-4-57c-1-9 10-10 12-2l5 39-1-53c0-10 12-10 13 0l1 52 3-48c1-9 12-8 12 1l-2 50 8-34c2-8 13-6 11 3l-9 46c9-13 20-9 13 3l-19 34c-8 15-34 18-44 1Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 108c12-12 27-13 40-3M51 118c9-6 21-6 30 0" fill="none" stroke="currentColor" stroke-width="2" opacity=".6"/></svg></div><span class="eloa-spark spark-one" aria-hidden="true">✦</span><span class="eloa-spark spark-two" aria-hidden="true">✦</span></div>
+            <div class="project-meta">
+              <p class="project-kind">Multimodal yapay zekâ</p>
+              <h3>Eloa</h3>
+              <p>El, yüz ve rüya yorumları. Kamera rehberi doğru kareyi yakalatıyor, Gemini görseli okuyor, Groq metni hızla toparlıyor.</p>
+              <div class="project-tags"><span>Flutter</span><span>Gemini</span><span>Groq</span></div>
+              <div class="project-links"><a class="project-link" href="https://github.com/furkankisisel/eloa" target="_blank" rel="noreferrer">GitHub’da incele <span>↗</span></a></div>
+            </div>
+          </article>
+        </div>
+        <div class="small-works reveal">
+          <h3>Küçük ama işe yarar</h3>
+          <ul>
+            <li><div><strong>YT Music Desktop</strong><p>Windows için hafif, resmî olmayan YouTube Music uygulaması. Müziği kesmeden kendini güncelliyor.</p></div><a class="project-link" href="https://github.com/furkankisisel/ytmusic-desktop-releases/releases/latest" target="_blank" rel="noreferrer">İndir <span>↓</span></a></li>
+            <li><div><strong>Superbox Takip</strong><p>Evdeki interneti hangi cihazın ne kadar kullandığını doğrudan modemden okuyor. Android ve Windows.</p></div><a class="project-link" href="https://superbox-takip-ml1d3.web.app" target="_blank" rel="noreferrer">Siteye git <span>↗</span></a></li>
+          </ul>
         </div>
       </section>
 
       <section class="navi-break section">
         <div class="break-copy reveal"><p class="eyebrow"><span></span> Navi'nin notu</p><h2>"En iyi projeler, <em>merakla</em> başlar."</h2><p>Navi, her sayfada küçük bir işaret bırakır: biraz oyun, biraz keşif ve bolca dikkat.</p></div>
-        <div class="mini-navi reveal"><img src="navi.png" alt="Navi" /></div>
+        <div class="mini-navi reveal"><img src="navi.webp" alt="Navi" /></div>
       </section>
 
       <section class="contact section" id="iletisim">
@@ -158,7 +216,7 @@
     </main>
 
     <footer><span>© 2026 Furkan Çalık</span><span>Furkan &amp; Navi tarafından özenle yapıldı.</span><a href="#top">Yukarı çık ↑</a></footer>
-  <script src="script.js"></script>
+  <script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
   <script type="importmap">
     {
       "imports": {

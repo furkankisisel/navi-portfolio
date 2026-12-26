@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 
 const host = document.querySelector('.webgl-canvas');
 const stage = document.querySelector('.navi-stage');
@@ -23,7 +24,7 @@ async function start() {
   light.position.set(-400, 600, 1000); scene.add(light);
   const fill = new THREE.DirectionalLight(0x8cf0dd, 1.8);
   fill.position.set(500, 150, -400); scene.add(fill);
-  const gltf = await new GLTFLoader().loadAsync('navi-tripo-web.glb');
+  const gltf = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('navi-tripo-web.glb');
   const model = gltf.scene, actor = new THREE.Group(), pivot = new THREE.Group();
   actor.add(pivot); pivot.add(model); scene.add(actor);
   model.updateMatrixWorld(true);
@@ -63,15 +64,13 @@ async function start() {
   }
   dock(stage, 'hero', 'navi-dock-hero');
   dock(document.querySelector('#hakkimda'), 'about', 'navi-dock-flow');
-  document.querySelectorAll('.project-visual').forEach((element, i) => dock(element, `project-${i}`, 'navi-dock-project'));
+  document.querySelectorAll('.project-visual[data-navi-dock]').forEach((element, i) => dock(element, `project-${i}`, 'navi-dock-project'));
   const quoteDock = dock(document.querySelector('.mini-navi'), 'quote', 'navi-dock-quote');
-  dock(document.querySelector('#iletisim'), 'contact', 'navi-dock-flow');
   const railElement = document.createElement('div');
   railElement.className = 'navi-dock navi-dock-rail';
   railElement.setAttribute('aria-hidden', 'true');
   document.body.append(railElement);
   const railDock = { element: railElement, name: 'scroll-rail' };
-  const heroSection = stage.closest('.hero');
   document.body.classList.add('navi-enabled');
   const point = new THREE.Vector2(), target = new THREE.Vector2(), pointer = new THREE.Vector2(), look = new THREE.Vector2();
   const offset = new THREE.Quaternion(), euler = new THREE.Euler();
@@ -128,15 +127,15 @@ async function start() {
       point.copy(target);
       return;
     }
-    const shouldUseRail = width > 760
-      ? window.scrollY > Math.max(280, height * .52)
-      : heroSection.getBoundingClientRect().bottom <= 150;
+    // A single-column layout has no free edge for the rail, so small screens
+    // use the space reserved by each section's dock instead.
+    const shouldUseRail = width > 760 && window.scrollY > Math.max(280, height * .52);
     railElement.classList.toggle('is-active', shouldUseRail);
     if (shouldUseRail) {
       const rect = railElement.getBoundingClientRect();
       const changed = activeDock !== railDock;
       railMode = true; activeDock = railDock; dockRect = rect;
-      desiredSize = Math.min(width <= 760 ? 82 : 105, rect.width * .64, rect.height * .56);
+      desiredSize = Math.min(105, rect.width * .64, rect.height * .56);
       target.set(rect.left + rect.width / 2, rect.top + rect.height / 2);
       if (changed) { opacity = 0; drift = 0; tourUntil = 0; point.copy(target); }
       else point.copy(target);
@@ -179,6 +178,8 @@ async function start() {
     nextTour = elapsed + 8;
   }
   function farewell() {
+    // Scrolling must not override the visitor's pause or reduced-motion choice.
+    if (paused) return;
     greet();
     helloUntil = elapsed + 4;
     farewellUntil = helloUntil;
@@ -334,7 +335,7 @@ async function start() {
       const footY = (-projectedFoot.y * .5 + .5) * height;
       footLeft = Math.min(footLeft, footX); footRight = Math.max(footRight, footX); footBottom = Math.max(footBottom, footY);
     }
-    const platformBaseCenterX = dockRect ? dockRect.right - (width <= 760 ? 82 : 101) : point.x;
+    const platformBaseCenterX = dockRect ? dockRect.right - 101 : point.x;
     const platformBaseCenterY = height - 57.5;
     const desiredPlatformShiftX = railMode ? clamp((footLeft + footRight) * .5 - platformBaseCenterX, -18, 18) : 0;
     const desiredPlatformShiftY = railMode ? clamp(footBottom + 3 - platformBaseCenterY, -30, 34) : 0;
@@ -342,7 +343,7 @@ async function start() {
     platformShiftY = damp(platformShiftY, desiredPlatformShiftY, 15, dt);
     railElement.style.setProperty('--platform-shift-x', `${platformShiftX.toFixed(2)}px`);
     railElement.style.setProperty('--platform-shift-y', `${platformShiftY.toFixed(2)}px`);
-    const state = paused ? 'Dinleniyor' : farewellActive ? 'Görüşürüz Furkan! ✦' : hello ? 'Merhaba Furkan! ✦' : scrollWalking ? 'Seninle geliyor' : moving ? 'Biraz keşif zamanı' : 'İmlecini merak ediyor';
+    const state = paused ? 'Dinleniyor' : farewellActive ? 'Görüşürüz! ✦' : hello ? 'Merhaba! ✦' : scrollWalking ? 'Seninle geliyor' : moving ? 'Biraz keşif zamanı' : 'İmlecini merak ediyor';
     if (state !== lastState) { note.textContent = state; lastState = state; }
     opacity = damp(opacity, activeDock ? 1 : 0, 12, dt);
     host.style.opacity = String(opacity);
