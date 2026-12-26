@@ -527,9 +527,9 @@ h1{letter-spacing:-.05em}
 .project-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:auto;padding-top:20px}
 .project-link{margin-top:0;padding:6px 0;font-size:.92rem}
 
-.project.navi-app{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:0;overflow:hidden;border-radius:28px;color:#edf6e6;background:radial-gradient(ellipse at 88% 8%,rgba(110,229,208,.26),transparent 52%),radial-gradient(ellipse at 60% 110%,rgba(255,123,102,.2),transparent 48%),#102d34}
-.navi-app .project-visual{order:2;overflow:visible;height:auto;min-height:520px;border-radius:0;display:flex;align-items:center}
-.navi-app .project-visual>img{flex:none;width:calc(100% - 40px);height:auto;border-radius:30px;box-shadow:0 34px 70px rgba(3,16,20,.5)}
+.project.navi-app{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:0;overflow:hidden;border-radius:28px;color:#edf6e6;background:radial-gradient(ellipse at var(--glow,52% 46%),rgba(150,104,246,.42),transparent 46%),radial-gradient(ellipse at 96% 4%,rgba(110,229,208,.2),transparent 48%),radial-gradient(ellipse at 66% 112%,rgba(228,122,190,.26),transparent 46%),#102d34}
+.navi-app .project-visual{order:2;overflow:visible;height:auto;min-height:500px;border-radius:0;display:flex;align-items:center}
+.navi-app .project-visual>img{flex:none;width:calc(100% - 40px);height:auto;border-radius:4.1%/9.6%;box-shadow:0 0 0 1px rgba(255,255,255,.09),0 34px 80px rgba(8,8,30,.55)}
 .navi-app .project-meta{padding:56px 24px 56px 48px;justify-content:center;flex:initial}
 .navi-app .project-meta h3{font-size:clamp(3.4rem,6vw,5.6rem);letter-spacing:-.06em;margin-bottom:18px}
 .navi-app .project-meta>.project-kind{color:var(--mint)}
@@ -575,14 +575,14 @@ h1{letter-spacing:-.05em}
 .small-works p{margin:5px 0 0;max-width:52ch;color:#526268;font-size:.93rem;line-height:1.5}
 .small-works .project-link{flex:none}
 
-@media(max-width:1000px){.project-visual{height:310px}.project .phone{width:62%}.project.navi-app{grid-template-columns:1fr}.navi-app .project-meta{padding:44px 36px 12px}.navi-app .project-visual{min-height:0;padding:30px 0 40px 36px}}
+@media(max-width:1000px){.project-visual{height:310px}.project .phone{width:62%}.project.navi-app{--glow:36% 82%;grid-template-columns:1fr}.navi-app .project-meta{padding:44px 36px 12px}.navi-app .project-visual{min-height:0;padding:30px 0 40px 36px}}
 @media(max-width:760px){
 .project-list{grid-template-columns:minmax(0,1fr);gap:58px}
 .project,.project:last-child,.project.catisma,.project.audiometer,.project.misal,.project.navi-app{grid-column:1/-1}
 .project-visual,.audiometer .project-visual,.misal .project-visual{height:330px}
-.navi-app .project-visual{height:auto;padding:26px 0 34px 24px}
+.navi-app .project-visual{height:auto;padding:26px 14px 14px}
 .navi-app .project-meta{padding:36px 24px 8px}
-.navi-app .project-visual>img{width:150%;border-radius:20px}
+.navi-app .project-visual>img{width:100%}
 .catisma .project-visual{height:auto;aspect-ratio:16/10}
 .project .phone{width:min(57%,230px)}
 .small-works{grid-template-columns:1fr;margin-top:70px}
