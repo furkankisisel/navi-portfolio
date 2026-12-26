@@ -64,9 +64,8 @@ async function start() {
   }
   dock(stage, 'hero', 'navi-dock-hero');
   dock(document.querySelector('#hakkimda'), 'about', 'navi-dock-flow');
-  document.querySelectorAll('.project-visual').forEach((element, i) => dock(element, `project-${i}`, 'navi-dock-project'));
+  document.querySelectorAll('.project-visual[data-navi-dock]').forEach((element, i) => dock(element, `project-${i}`, 'navi-dock-project'));
   const quoteDock = dock(document.querySelector('.mini-navi'), 'quote', 'navi-dock-quote');
-  dock(document.querySelector('#iletisim'), 'contact', 'navi-dock-flow');
   const railElement = document.createElement('div');
   railElement.className = 'navi-dock navi-dock-rail';
   railElement.setAttribute('aria-hidden', 'true');
