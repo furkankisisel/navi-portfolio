@@ -550,10 +550,11 @@ h1{letter-spacing:-.05em}
 .project:hover .phone.p-front{transform:translateY(-14px) rotate(5deg)}
 .mira .project-visual{background:radial-gradient(circle at 50% 13%,#f3c969 0 8%,transparent 8.4%),#dcebe6}
 /* These screenshots already include the phone frame. */
-.mira .phone{width:min(58%,264px);border:0;border-radius:12.4%/7.4%}
-.mira .phone.p-back{left:5%}
-.mira .phone.p-front{right:5%}
-.prayly .project-visual{background:radial-gradient(circle at 24% 14%,#ecd77f 0 9%,transparent 9.4%),#1b3b47}
+.phone{width:min(58%,264px)}
+.mira .phone{border:0;border-radius:12.4%/7.4%}
+.phone.p-back{left:5%}
+.phone.p-front{right:5%}
+.prayly .project-visual{background:radial-gradient(circle at 22% 12%,#f5b83d 0 7%,transparent 7.4%),#1d3a63}
 .audiometer .project-visual{background:#cfe5e2}
 .audiometer .project-visual>img{position:absolute;left:9%;top:13%;width:98%;height:auto;border-radius:16px 0 0;box-shadow:0 24px 44px rgba(31,91,98,.2)}
 .misal .project-visual{background:radial-gradient(ellipse at 20% 0,rgba(110,229,208,.2),transparent 55%),#142c33}
@@ -574,7 +575,7 @@ h1{letter-spacing:-.05em}
 .small-works p{margin:5px 0 0;max-width:52ch;color:#526268;font-size:.93rem;line-height:1.5}
 .small-works .project-link{flex:none}
 
-@media(max-width:1000px){.project-visual{height:310px}.mira .phone{width:62%}.project.navi-app{grid-template-columns:1fr}.navi-app .project-meta{padding:44px 36px 12px}.navi-app .project-visual{min-height:0;padding:30px 0 40px 36px}}
+@media(max-width:1000px){.project-visual{height:310px}.project .phone{width:62%}.project.navi-app{grid-template-columns:1fr}.navi-app .project-meta{padding:44px 36px 12px}.navi-app .project-visual{min-height:0;padding:30px 0 40px 36px}}
 @media(max-width:760px){
 .project-list{grid-template-columns:minmax(0,1fr);gap:58px}
 .project,.project:last-child,.project.catisma,.project.audiometer,.project.misal,.project.navi-app{grid-column:1/-1}
@@ -583,8 +584,7 @@ h1{letter-spacing:-.05em}
 .navi-app .project-meta{padding:36px 24px 8px}
 .navi-app .project-visual>img{width:150%;border-radius:20px}
 .catisma .project-visual{height:auto;aspect-ratio:16/10}
-.phone{width:min(48%,200px)}
-.mira .phone{width:min(57%,230px)}
+.project .phone{width:min(57%,230px)}
 .small-works{grid-template-columns:1fr;margin-top:70px}
 .small-works li{gap:18px}
 }
